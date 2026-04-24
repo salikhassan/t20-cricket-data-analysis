@@ -17,4 +17,4 @@ Analyze what makes a great T20 batsman using metrics like strike rate, consisten
 - Visualization & Insights
 
 ## Sample Output
-![Top Players](images/top10.png)
+![Top Players](images/top10.png)# t20-cricket-data-analysis
